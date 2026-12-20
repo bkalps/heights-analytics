@@ -104,6 +104,8 @@ h1 em,h2 em { font-style:normal; color:var(--blue); }
 .practice-card p { color:var(--muted); max-width:470px; }
 .practice-card ul { list-style:none; padding:0; margin:28px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:10px 24px; font-size:14px; }
 .practice-card li:before { content:"—"; color:var(--blue); margin-right:8px; }
+.practice-examples { margin-top:80px; }
+.practice-examples .audience-grid { margin-top:24px; }
 
 .bridge { background:var(--navy-deep); color:white; position:relative; overflow:hidden; }
 .bridge:after { content:""; position:absolute; width:420px; height:420px; right:-180px; top:-180px; border-radius:50%; border:1px solid rgba(255,255,255,.08); box-shadow:0 0 0 80px rgba(255,255,255,.025),0 0 0 160px rgba(255,255,255,.018); }
