@@ -2,6 +2,8 @@
 
 This is a plain HTML/CSS/JavaScript starter for the Heights Analytics homepage.
 
+https://heightsanalytics.com
+
 ## Structure
 
 ```text
