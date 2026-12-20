@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Heights Analytics mark">
-  <rect width="96" height="96" fill="#0b5d91"/>
-  <path d="M8 8h80v80H8z" fill="none" stroke="#f7f5ef" stroke-width="2"/>
-  <g fill="#f7f5ef">
-    <path d="M48 10l18 18-18 18-18-18z"/>
-    <path d="M48 50l18 18-18 18-18-18z"/>
-    <path d="M10 48l18-18 18 18-18 18z"/>
-    <path d="M50 48l18-18 18 18-18 18z"/>
-  </g>
-  <path d="M48 20l28 28-28 28L20 48z" fill="#12649a" stroke="#f7f5ef" stroke-width="4"/>
-  <circle cx="48" cy="48" r="7" fill="#f7f5ef"/>
-  <path d="M48 27v42M27 48h42" stroke="#f7f5ef" stroke-width="3"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Heights Analytics mark"><title>Heights Analytics</title><rect x="0" y="37.5" width="10.5" height="10.5" fill="#0b5d91"/><path d="M5.25 39.35L8.65 42.75L5.25 46.15L1.85 42.75Z" fill="#f7f5ef"/><rect x="12.5" y="25" width="10.5" height="10.5" fill="#0b5d91"/><path d="M17.75 26.85L21.15 30.25L17.75 33.65L14.35 30.25Z" fill="#f7f5ef"/><rect x="12.5" y="37.5" width="10.5" height="10.5" fill="#0b5d91"/><path d="M17.75 39.35L21.15 42.75L17.75 46.15L14.35 42.75Z" fill="#f7f5ef"/><rect x="25" y="12.5" width="10.5" height="10.5" fill="#0b5d91"/><path d="M30.25 14.35L33.65 17.75L30.25 21.15L26.85 17.75Z" fill="#f7f5ef"/><rect x="25" y="25" width="10.5" height="10.5" fill="#0b5d91"/><path d="M30.25 26.85L33.65 30.25L30.25 33.65L26.85 30.25Z" fill="#f7f5ef"/><rect x="25" y="37.5" width="10.5" height="10.5" fill="#0b5d91"/><path d="M30.25 39.35L33.65 42.75L30.25 46.15L26.85 42.75Z" fill="#f7f5ef"/><rect x="37.5" y="0" width="10.5" height="10.5" fill="#4b8db8"/><rect x="37.5" y="12.5" width="10.5" height="10.5" fill="#4b8db8"/><rect x="37.5" y="25" width="10.5" height="10.5" fill="#4b8db8"/><rect x="37.5" y="37.5" width="10.5" height="10.5" fill="#4b8db8"/></svg>
